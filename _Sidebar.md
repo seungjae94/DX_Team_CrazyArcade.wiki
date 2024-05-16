@@ -12,4 +12,4 @@
 * [2024-05-22](https://github.com/seungjae94/DX_Team_CrazyArcade/wiki/2024%E2%80%9005%E2%80%9022)
 
 ## 클라이언트 서버 통신
-* [타이틀 - 로비]
+* [타이틀 - 로비](https://github.com/seungjae94/DX_Team_CrazyArcade/wiki/%ED%83%80%EC%9D%B4%ED%8B%80-%E2%80%90-%EB%A1%9C%EB%B9%84)
