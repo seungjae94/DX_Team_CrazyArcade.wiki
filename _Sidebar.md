@@ -10,3 +10,6 @@
 * [2024-05-20](https://github.com/seungjae94/DX_Team_CrazyArcade/wiki/2024%E2%80%9005%E2%80%9020)
 * [2024-05-21](https://github.com/seungjae94/DX_Team_CrazyArcade/wiki/2024%E2%80%9005%E2%80%9021)
 * [2024-05-22](https://github.com/seungjae94/DX_Team_CrazyArcade/wiki/2024%E2%80%9005%E2%80%9022)
+
+## 클라이언트 서버 통신
+* [타이틀 - 로비]
