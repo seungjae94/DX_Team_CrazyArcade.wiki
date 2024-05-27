@@ -1,10 +1,14 @@
 ## DirectX 팀 프로젝트 - 크레이지 아케이드
 
-타이틀 | 로비
-:-------------------------:|:-------------------------:
-![image](https://github.com/seungjae94/DX_Team_CrazyArcade/assets/102232291/ca11fb29-df46-4976-b0bf-47f1f4871e8f)|![image](https://github.com/seungjae94/DX_Team_CrazyArcade/assets/102232291/7a0ba055-80e4-4d1a-a4a3-922835888b4e)
+타이틀
+:-------------------------:
+![image](https://github.com/seungjae94/DX_Team_CrazyArcade/assets/102232291/ca11fb29-df46-4976-b0bf-47f1f4871e8f)
 
-플레이 | 
+로비
+:-------------------------:
+![image](https://github.com/seungjae94/DX_Team_CrazyArcade/assets/102232291/7a0ba055-80e4-4d1a-a4a3-922835888b4e)
+
+플레이
 :-------------------------:|
 ![image](https://github.com/seungjae94/DX_Team_CrazyArcade/assets/102232291/4f4af539-5af2-4abe-ae37-e586b6ee3c3c)|
 
