@@ -1,1 +1,30 @@
-DirectX 기반 크레이지 아케이드
+# DirectX 팀 프로젝트 - 크레이지 아케이드
+
+![image](https://gist.github.com/assets/102232291/01492df4-5357-4d58-baee-1608430bbab3)
+
+# 팀원 소개
+
+## 엔진
+|[이승재](https://github.com/seungjae94)|[최수빈](https://github.com/CyberFruitSeeker)|
+| --- | --- |
+|<img src="https://github.com/seungjae94.png" width="300"/>|<img src="https://github.com/CyberFruitSeeker.png" width="300"/>|
+
+## 서버
+|[유성민](https://github.com/ehlsmsrpanjdi)|[조정우](https://github.com/JeongWoo9906626)|
+| --- | --- |
+|<img src="https://github.com/ehlsmsrpanjdi.png" width="300"/>|<img src="https://github.com/JeongWoo9906626.png" width="300"/>|
+
+## 맵
+|[김수원](https://github.com/rla5233)|[조선욱](https://github.com/GS8LIFE)|
+| --- | --- |
+|<img src="https://github.com/rla5233.png" width="300"/>|<img src="https://github.com/GS8LIFE.png" width="300"/>|
+
+## UI
+|[박경택](https://github.com/PKingTeak)|[박지윤](https://github.com/yoon-park)|
+| --- | --- |
+|<img src="https://github.com/PKingTeak.png" width="300"/>|<img src="https://github.com/yoon-park.png" width="300"/>|
+
+## 캐릭터
+|[이태환](https://github.com/BlueT13)|[진연호](https://github.com/yhjin0704)|
+| --- | --- |
+|<img src="https://github.com/BlueT13.png" width="300"/>|<img src="https://github.com/yhjin0704.png" width="300"/>|
