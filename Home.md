@@ -1,4 +1,4 @@
-# DirectX 팀 프로젝트 - 크레이지 아케이드
+## DirectX 팀 프로젝트 - 크레이지 아케이드
 
 ![image](https://github.com/seungjae94/DX_Team_CrazyArcade/assets/102232291/ca11fb29-df46-4976-b0bf-47f1f4871e8f)
 
